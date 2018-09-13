@@ -40,5 +40,5 @@ void setup()
    while (wifiMulti.run() != WL_CONNECTED)
    {       
        delay(250);
-       Serial.print('.');
+       Serial.print('.'); <br />
    }
