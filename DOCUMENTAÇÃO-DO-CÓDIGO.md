@@ -1,7 +1,7 @@
 **Introdução**
 
 
-Este Documento tem por objetivo demonstrar os códigos que serão utilizados para Elaboração 
-do projeto Dados Da Pinga.
+Este Documento tem por objetivo demonstrar os códigos que serão utilizados na Elaboração 
+do projeto "Dados Da Pinga".
 
 
