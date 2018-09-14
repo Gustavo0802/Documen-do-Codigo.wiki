@@ -9,7 +9,7 @@ do projeto "Dados Da Pinga". Através da Documentação para código Arduíno.
 
 #include <ESP8266WiFi.h> 
 //lib do wifi para o ESP8266
-#include <ESP8266WiFiMulti.h> 
+#include <ESP8266WiFiMulti.h>
 //lib do wifi para o ESP8266
 #include <ArduinoOTA.h> 
 //lib do ArduinoOTA
@@ -38,17 +38,18 @@ void setup()
    //inicia serial com 115200 bits por segundo
    Serial.begin(115200);
     
-   Serial.println("Booting");   
+   //Serial.println("Booting");   
     
-   wifiMulti.addAP(ssid, password); 
+   //wifiMulti.addAP(ssid, password); 
     
-   Serial.println("Connecting ...");
+   //Serial.println("Connecting ...");
     
-   while (wifiMulti.run() != WL_CONNECTED)
+   //while (wifiMulti.run() != WL_CONNECTED);
    {       
-       delay(250);
-       Serial.print('.'); 
+      // delay(250);
+     //  Serial.print('.'); 
     
  }
+
 
 
