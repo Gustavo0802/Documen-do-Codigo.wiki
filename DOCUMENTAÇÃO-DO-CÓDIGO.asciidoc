@@ -5,6 +5,11 @@ Este Documento tem por objetivo demonstrar os códigos que serão utilizados na 
 do projeto "Dados Da Pinga". Através da Documentação para código Arduíno.
 
 
+
+
+
+
+
 **Código** 
 
 #include <ESP8266WiFi.h> //lib do wifi para o ESP8266
