@@ -5,7 +5,7 @@ Este Documento tem por objetivo demonstrar os códigos que serão utilizados na 
 do projeto "Dados Da Pinga". Através da Documentação para código Arduíno.
 
 
-**Código**
+**Código** 
 
 #include <ESP8266WiFi.h> //lib do wifi para o ESP8266
 #include <ESP8266WiFiMulti.h> //lib do wifi para o ESP8266
@@ -40,5 +40,8 @@ void setup()
    while (wifiMulti.run() != WL_CONNECTED)
    {       
        delay(250);
-       Serial.print('.'); <br />
-   }
+       Serial.print('.'); 
+    
+ }
+
+
